@@ -1,0 +1,28 @@
+:root { --bg: #14201b; --text: #eef0e8; --soft: #a3ada3; --rule: #2e3f36; --amber: #e8b04b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font: 1rem/1.55 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+h1 { font: 700 2.6rem/1.1 "Arial Narrow", "Roboto Condensed", Impact, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+header { border-bottom: 3px solid var(--amber); padding-bottom: 1rem; }
+header p, footer, small, dt, th, #status { color: var(--soft); }
+#drop { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; padding: 1.5rem 0; }
+#status { width: 100%; font-size: .9rem; }
+input[type="file"] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.primary { background: var(--amber); color: var(--bg); font-weight: 700; padding: .85rem 1.4rem; border-radius: 2px; cursor: pointer; }
+button { font: inherit; color: var(--text); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: .5rem 0; }
+.primary:focus-within, button:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+h2 { font-size: 1.1rem; margin: 1rem 0; overflow-wrap: anywhere; }
+h3 { font-size: .9rem; margin: 2rem 0 .5rem; border-bottom: 1px solid var(--rule); padding-bottom: .35rem; }
+canvas { width: 100%; height: 160px; display: block; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); border-top: 1px solid var(--rule); margin-top: 1.25rem; }
+dl div { padding: 1rem .5rem 1rem 0; border-bottom: 1px solid var(--rule); }
+dt { font-size: .8rem; }
+dd, td { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-variant-numeric: tabular-nums; }
+dd { font-size: 2rem; color: var(--amber); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .45rem .5rem .45rem 0; border-bottom: 1px solid var(--rule); }
+th { font-size: .8rem; font-weight: 400; }
+ul { padding-left: 1.1rem; }
+li { margin-bottom: .35rem; }
+#sheet button { margin-top: 1.5rem; }
+footer { margin-top: 2.5rem; font-size: .85rem; }

@@ -1,13 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Earring Predict</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Mesurez le tempo, le niveau et la structure d'un morceau. Le fichier reste sur votre appareil." />
+    <link rel="icon" href="data:," />
+    <title>Earring Predict, fiche technique d’un morceau</title>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <main>
+      <header>
+        <h1>Earring Predict</h1>
+        <p>La fiche technique de votre morceau avant sa sortie. Le fichier ne quitte pas votre appareil.</p>
+      </header>
+
+      <div id="drop">
+        <label class="primary">Choisir un fichier audio<input id="file" type="file" accept="audio/*" /></label>
+        <button id="demo" type="button">Essayer avec l’extrait de synthèse</button>
+        <p id="status" role="status">Vous pouvez aussi glisser un fichier ici.</p>
+      </div>
+
+      <article id="sheet" hidden>
+        <h2 id="name"></h2>
+        <canvas id="wave" role="img" aria-label="Forme d’onde et découpage du morceau"></canvas>
+        <dl id="measures"></dl>
+        <h3>Structure</h3>
+        <table>
+          <thead><tr><th>Partie</th><th>Début</th><th>Durée</th><th>Niveau moyen</th></tr></thead>
+          <tbody id="parts"></tbody>
+        </table>
+        <h3>À vérifier</h3>
+        <ul id="notes"></ul>
+        <button id="export" type="button">Télécharger la fiche (JSON)</button>
+      </article>
+
+      <footer>
+        Mesures indicatives : le tempo peut sortir à la moitié ou au double, le niveau est un RMS (pas des LUFS),
+        la structure suit seulement les changements de volume. Cet outil ne prédit pas le succès d’un titre.
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

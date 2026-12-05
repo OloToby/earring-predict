@@ -1,6 +1,0 @@
-@import "tailwindcss";
-
-body {
-  background-color: #020617; /* Slate 950 fallback */
-  color: white;
-}
